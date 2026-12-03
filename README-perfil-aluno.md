@@ -5,7 +5,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E75B6&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+QA+Engineer+%F0%9F%91%8B;Automatizo+testes+com+Playwright+%F0%9F%8E%AD;Page+Object+%7C+CI%2FCD+%7C+Data+Driven;S%C3%A3o+Jos%C3%A9+dos+Campos%2C+SP" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E75B6&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+QA+Senior+%F0%9F%91%8B;Automatizo+testes+com+Playwright+%F0%9F%8E%AD;Page+Object+%7C+CI%2FCD+%7C+Data+Driven;Brasília+DF" alt="Typing SVG" />
 
 </div>
 
