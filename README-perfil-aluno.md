@@ -41,7 +41,7 @@ Ao longo de **94 aulas e ~15 horas** de conteúdo aprendi a construir uma suíte
 
 ## 🚀 Projeto em Destaque
 
-### 🎭 [app-northwind — Automação E2E com Playwright](https://github.com/SEU-USUARIO/app-northwind)
+### 🎭 [app-northwind — Automação E2E com Playwright](https://github.com/Rafael3002/app-northwind)
 
 > Projeto profissional desenvolvido durante a formação Gotas de Tecnologia.
 > Pipeline CI/CD configurado e rodando no GitHub Actions.
@@ -52,7 +52,7 @@ Ao longo de **94 aulas e ~15 horas** de conteúdo aprendi a construir uma suíte
 
 
 <!-- Caminho: GitHub > Actions > clique no run verde > tire screenshot > salve como pipeline.png -->
-[![Playwright Tests](https://github.com/cursosgotasdetecnologia/app-northwind/actions/workflows/playwright.yml/badge.svg)](https://github.com/cursosgotasdetecnologia/app-northwind/actions/workflows/playwright.yml)
+[![Playwright Tests](https://github.com/Rafael3002/app-northwind/actions/workflows/playwright.yml/badge.svg)](https://github.com/Rafael3002/app-northwind/actions/workflows/playwright.yml)
 
 **O que foi implementado:**
 
