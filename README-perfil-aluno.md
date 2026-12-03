@@ -17,7 +17,7 @@ Sou QA Engineer formado pela trilha **QA Engineer com Playwright — Do Zero Té
 
 Ao longo de **94 aulas e ~15 horas** de conteúdo aprendi a construir uma suíte de testes profissional do zero — com arquitetura escalável, dados dinâmicos, relatórios profissionais e pipeline de CI/CD rodando no GitHub Actions.
 
-📍 São José dos Campos, SP
+📍 Brasília, DF
 
 ---
 
