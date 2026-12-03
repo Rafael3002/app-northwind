@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- SUBSTITUA pela sua foto do GitHub -->
-<img src="https://avatars.githubusercontent.com/SEU-USUARIO" width="150" style="border-radius: 50%"/>
+<img src="https://avatars.githubusercontent.com/Rafael3002" width="150" style="border-radius: 50%"/>
 
 <br/>
 
