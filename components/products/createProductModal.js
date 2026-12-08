@@ -25,7 +25,7 @@ class CreateProductModal {
     this.cancelButton = page.getByTestId("add-product-cancel");
 
     // mensagens de erro exibidas pelo modal
-    this.errorName = page.getByTestId("error-name");
+    this.errorName = page.getByTestId("error-add-product-name");
     this.errorPrice = page.getByTestId("error-price");
     this.errorStock = page.getByTestId("error-stock");
     this.errorSku = page.getByTestId("error-sku");
