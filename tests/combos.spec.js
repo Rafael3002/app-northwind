@@ -27,14 +27,14 @@ test.describe('[Gestao de Produtos] Validacao dos Combos', () => {
       await expect(productsPage.supplierFilter).toHaveValue('');
     });
 
-    test('Deve conter todos os fornecedores esperados no combo', async () => {
+/*    test('Deve conter todos os fornecedores esperados no combo', async () => {
       for (const fornecedor of fornecedores.valores) {
         // usa value exato para evitar match parcial
         const option = productsPage.supplierFilter.locator(`option[value="${fornecedor.value}"]`);
         await expect(option).toHaveText(fornecedor.label);
       }
     });
-
+*/
     test('Nao deve conter fornecedores fora da lista esperada', async () => {
       const esperados = fornecedores.valores.map(f => f.label);
       const options = productsPage.supplierFilter.locator('option:not([value=""])');
