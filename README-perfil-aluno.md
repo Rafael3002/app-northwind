@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- SUBSTITUA pela sua foto do GitHub -->
-<img src="https://avatars.githubusercontent.com/SEU-USUARIO" width="150" style="border-radius: 50%"/>
+<img src="https://avatars.githubusercontent.com/Rafael3002" width="150" style="border-radius: 50%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E75B6&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+QA+Engineer+%F0%9F%91%8B;Automatizo+testes+com+Playwright+%F0%9F%8E%AD;Page+Object+%7C+CI%2FCD+%7C+Data+Driven;S%C3%A3o+Jos%C3%A9+dos+Campos%2C+SP" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=435&lines=Ol%C3%A1!+Sou+QA+Senior!;Automatizo+testes+com+Playwright+%F0%9F%8E%AD;Page+Object+%7C+CI%2FCD+%7C+Data+Driven;Bras%C3%ADlia%2FDF" alt="Typing SVG" />
 
 </div>
 
@@ -17,7 +17,7 @@ Sou QA Engineer formado pela trilha **QA Engineer com Playwright — Do Zero Té
 
 Ao longo de **94 aulas e ~15 horas** de conteúdo aprendi a construir uma suíte de testes profissional do zero — com arquitetura escalável, dados dinâmicos, relatórios profissionais e pipeline de CI/CD rodando no GitHub Actions.
 
-📍 São José dos Campos, SP
+📍 Brasília, DF
 
 ---
 
@@ -41,7 +41,7 @@ Ao longo de **94 aulas e ~15 horas** de conteúdo aprendi a construir uma suíte
 
 ## 🚀 Projeto em Destaque
 
-### 🎭 [app-northwind — Automação E2E com Playwright](https://github.com/SEU-USUARIO/app-northwind)
+### 🎭 [app-northwind — Automação E2E com Playwright](https://github.com/Rafael3002/app-northwind)
 
 > Projeto profissional desenvolvido durante a formação Gotas de Tecnologia.
 > Pipeline CI/CD configurado e rodando no GitHub Actions.
@@ -52,7 +52,7 @@ Ao longo de **94 aulas e ~15 horas** de conteúdo aprendi a construir uma suíte
 
 
 <!-- Caminho: GitHub > Actions > clique no run verde > tire screenshot > salve como pipeline.png -->
-[![Playwright Tests](https://github.com/cursosgotasdetecnologia/app-northwind/actions/workflows/playwright.yml/badge.svg)](https://github.com/cursosgotasdetecnologia/app-northwind/actions/workflows/playwright.yml)
+[![Playwright Tests](https://github.com/Rafael3002/app-northwind/actions/workflows/playwright.yml/badge.svg)](https://github.com/Rafael3002/app-northwind/actions/workflows/playwright.yml)
 
 **O que foi implementado:**
 
@@ -81,8 +81,8 @@ Ao longo de **94 aulas e ~15 horas** de conteúdo aprendi a construir uma suíte
 
 ## 📬 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/evertonuli-tech)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cursosgotasdetecnologia/app-northwind)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-alfarone-2a87152a/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rafael3002/app-northwind)
 
 ---
 

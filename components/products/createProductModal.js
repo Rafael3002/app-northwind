@@ -12,7 +12,7 @@ class CreateProductModal {
 
 
     this.nameInput = page.getByTestId("add-product-name");
-    this.priceInput = page.getByTestId("edit-product-price");
+    this.priceInput = page.getByTestId("add-product-price");
     this.stockInput = page.getByTestId("add-product-stock");
     this.skuInput = page.getByTestId("add-product-sku");
     this.categoryDropdown = page.getByRole("button", {
@@ -25,7 +25,7 @@ class CreateProductModal {
     this.cancelButton = page.getByTestId("add-product-cancel");
 
     // mensagens de erro exibidas pelo modal
-    this.errorName = page.getByTestId("error-name");
+    this.errorName = page.getByTestId("error-add-product-name");
     this.errorPrice = page.getByTestId("error-price");
     this.errorStock = page.getByTestId("error-stock");
     this.errorSku = page.getByTestId("error-sku");
@@ -53,14 +53,20 @@ class CreateProductModal {
     await this.skuInput.fill(value);
   }
 
-  async selectCategory(name) {
+/*  async selectCategory(name) {
     await this.categoryDropdown.click();
     await this.page.getByRole("button", { name }).click();
+  }
+*/
+
+async selectCategory(name) {
+    await this.categoryDropdown.click();
+    await this.page.getByRole("button", { name }).first().click();
   }
 
   async selectSupplier(name) {
     await this.supplierDropdown.click();
-    await this.page.getByRole("button", { name }).click();
+    await this.page.getByRole("button", { name }).first().click();
   }
 
   // ações do modal

@@ -16,7 +16,7 @@ class EditProductModal {
     this.modalHeading = page.getByRole('heading', { name: 'Editar Produto' });
 
     // Mensagens de erro
-    this.errorName = page.getByTestId('error-name');
+    this.errorName = page.getByTestId('error-edit-product-name');
   }
 
   // Métodos de preenchimento
