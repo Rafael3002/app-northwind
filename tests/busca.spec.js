@@ -18,14 +18,19 @@ test.describe('[Gestao de Produtos] Busca Dinamica', () => {
     const termo = 'RGB';
     const rows = page.locator('table tbody tr');
 
+    await expect(rows.first()).toBeVisible();
+    const firstproductbefore = await rows.first().innerText();
     // conta antes de filtrar — tabela ja tem linhas
-    const totalAntes = await rows.count();
+//    const totalAntes = await rows.count();
 
     await productsPage.searchInput.fill(termo);
 
     // aguarda a tabela mudar de tamanho
-    await expect(rows).not.toHaveCount(totalAntes, { timeout: 10000 });
+//    await expect(rows).not.toHaveCount(totalAntes, { timeout: 10000 });
 
+    await expect(rows.first()).not.toHaveText(firstproductbefore, { timeout: 10000 });
+
+  await expect(rows.first()).toContainText(termo, { ignoreCase: true });
     const count = await rows.count();
     expect(count).toBeGreaterThan(0);
 

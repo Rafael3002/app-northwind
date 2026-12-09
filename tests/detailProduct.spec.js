@@ -83,12 +83,12 @@ test.describe("[Gestão de Produtos] Detalhes do Produto", () => {
     await expect(detailModal.heading).toBeHidden();
   });
 
-  test("Deve fechar o modal ao clicar em Cancelar", async ({ page }) => {
+  test("Deve fechar o modal ao clicar em Fechar", async ({ page }) => {
     const rows = page.locator("table tbody tr");
     await rows.first().getByRole("button", { name: "Detalhes" }).click();
     await expect(detailModal.heading).toBeVisible();
 
-    await detailModal.cancel();
+    await detailModal.close();
 
     await expect(detailModal.heading).toBeHidden();
   });

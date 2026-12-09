@@ -5,7 +5,7 @@ class ProductDetailModal {
     this.heading = page.getByRole('heading', { name: 'Detalhes do Produto' });
     this.closeButton = page.getByRole("button", { name: "Fechar" });
     this.cancelButton = page.getByRole("button", { name: "Cancelar" });
-    this.printButton = page.getByRole("button", { name: "Imprimir (PDF/PNG)" });
+    this.printButton = page.getByRole("button", { name: "Imprimir" });
 
     this.fieldId = page.getByText("ID:");
     this.fieldSku = page.getByText("SKU:");
