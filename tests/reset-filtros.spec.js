@@ -22,11 +22,11 @@ test.describe('[Gestao de Produtos] Reset de Filtros', () => {
 
     // 2 — aplica os 3 filtros
     await productsPage.searchInput.fill('Cinto');
-    
+
     await expect(rows).not.toHaveCount(totalInicial, { timeout: 10000 });
 
-    await productsPage.categoryFilter.selectOption('Informática');
-    await productsPage.supplierFilter.selectOption('4'); // GlobalTech Imports
+    await productsPage.categoryFilter.selectOption({ index: 1 });
+    await productsPage.supplierFilter.selectOption({ index: 1 }); // GlobalTech Imports
 
     // aguarda estabilizar apos os 3 filtros
     await page.waitForTimeout(500);

@@ -86,7 +86,7 @@
       "price": "15.00",
       "stock": "3",
       "category": "Acessórios",
-      "supplier": "BookExpress"
+      "supplier": "Book"
     },
     "dadosEdicao": {
       "novoNome": "Produto Edicao Confirmada",
@@ -103,6 +103,14 @@
     "nome": "Produto Inexeistente QA 9999",
     "esperado": {
       "mensagem": "Erro ao excluir"
+    }
+  },
+
+  "produtoInexistenteFiltro": {
+    "tipo": "erro",
+    "nome": "Produto Inexeistente QA 9999",
+    "esperado": {
+      "mensagem": "Nenhum produto encontrado."
     }
   },
 

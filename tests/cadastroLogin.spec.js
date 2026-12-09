@@ -23,9 +23,7 @@ test.describe("Cadastro de Usuário", () => {
       console.log("aria:", await botao.getAttribute("aria-disabled"));
 
       await cadastroPage.preencherFormulario(cenario.dados);
-      await expect(
-        cadastroPage.getMensagemErro(cenario.esperado.mensagem),
-      ).toBeVisible();
+      await expect(cadastroPage.getMensagemErro(cenario.esperado.mensagem),).toBeVisible();
       await expect(cadastroPage.getBotaoCadastrar()).toBeDisabled();
     });
 
