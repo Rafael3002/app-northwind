@@ -110,7 +110,7 @@ Validações de campos obrigatórios no modal de edição
       await productsPage.searchInput.fill(nomeFake);
 
       await expect(
-        page.getByText(dados.produtoInexistente.esperado.mensagem),
+        page.getByText(dados.produtoInexistenteFiltro.esperado.mensagem),
       ).toBeVisible();
     });
   });

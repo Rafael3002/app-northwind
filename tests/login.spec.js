@@ -6,17 +6,17 @@ test.describe("Login - Caminho Feliz", () => {
     await page.goto("/");
   });
 
-test("CA05 - Deve autenticar com sucesso e redirecionar para dashboard", async ({ page }) => {
+  test("CA05 - Deve autenticar com sucesso e redirecionar para dashboard", async ({ page }) => {
 
     const DASHBOARD_TITULO = "QA Automation Shop"
     const RULLES_BUTTON = "Regras do Playground"
 
-    await page.getByTestId("email-input").fill(process.env.USER_EMAIL);    
+    await page.getByTestId("email-input").fill(process.env.USER_EMAIL);
     await page.getByTestId("password-input").fill(process.env.USER_PASSWORD);
     await page.getByTestId("login-button").click();
-    await expect(page.getByRole("heading")).toContainText(DASHBOARD_TITULO);
+    await expect(page.getByRole("heading", { name: DASHBOARD_TITULO, level: 1 })).toBeVisible();;//level 1 pois é h1
     await expect(
-      page.getByRole("button", { name:RULLES_BUTTON })).toBeVisible();
+      page.getByRole("button", { name: RULLES_BUTTON })).toBeVisible();
   });
 });
 
@@ -27,7 +27,7 @@ test.describe("Login - Cenários de Erro", () => {
   test("CA01 - Deve exibir erro ao tentar login sem credenciais", async ({ page }) => {
     const dados = logindata.emailPassNull;
 
-    await page.getByTestId("email-input").fill(dados.email);   
+    await page.getByTestId("email-input").fill(dados.email);
     await page.getByTestId("password-input").fill(dados.password);
     await page.getByTestId("login-button").click();
     await expect(page.getByText(dados.expectMessage)).toBeVisible();
@@ -36,28 +36,28 @@ test.describe("Login - Cenários de Erro", () => {
   test("CA02 - Deve exibir erro ao não informar um email", async ({ page }) => {
     const dados = logindata.emailVazio;
 
-    await page.getByTestId("email-input").fill(dados.email);   
-    await page.getByTestId("password-input").fill(dados.password);
-    await page.getByTestId("login-button").click();
-    await expect(page.getByText(dados.expectMessage)).toBeVisible();
-  });
-  
-  
-  test("Deve exibir erro ao não informar senha", async ({ page }) => {
-    const dados = logindata.passwordVazio;
-    
-    await page.getByTestId("email-input").fill(dados.email);  
+    await page.getByTestId("email-input").fill(dados.email);
     await page.getByTestId("password-input").fill(dados.password);
     await page.getByTestId("login-button").click();
     await expect(page.getByText(dados.expectMessage)).toBeVisible();
   });
 
-  
+
+  test("Deve exibir erro ao não informar senha", async ({ page }) => {
+    const dados = logindata.passwordVazio;
+
+    await page.getByTestId("email-input").fill(dados.email);
+    await page.getByTestId("password-input").fill(dados.password);
+    await page.getByTestId("login-button").click();
+    await expect(page.getByText(dados.expectMessage)).toBeVisible();
+  });
+
+
 
   test("Deve exibir erro ao informar email invalido", async ({ page }) => {
     const dados = logindata.invalidEmail;
 
-    await page.getByTestId("email-input").fill(dados.email);   
+    await page.getByTestId("email-input").fill(dados.email);
     await page.getByTestId("password-input").fill(dados.password);
     await page.getByTestId("login-button").click();
     await expect(page.locator("form")).toContainText(dados.expectMessage);
